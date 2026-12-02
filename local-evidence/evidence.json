@@ -1,0 +1,128 @@
+[
+  {
+    "episode": 7,
+    "left": {
+      "episode": 7,
+      "torrent_hash": "40b90a3cc86979914ad1e5272204fd3ab1760e42",
+      "name": "[Exiled-Destiny]_Tenchi_Muyo_GXP_Ep07_(474AB1B5).mkv",
+      "verified_prefix_bytes": 66959847,
+      "verified_prefix_sha256": "72e9c45dfab5b406422c275e7067e795c130a691ed93367def2b057e72ae6fe6",
+      "verified_torrent_pieces": 8991,
+      "torrent_pieces": 9740
+    },
+    "right": {
+      "episode": 7,
+      "torrent_hash": "7e5bbfbb60e991d9957b204cb8851f58871e5367",
+      "name": "Tenchi Muyo GXP - 07 (DVDRip 720x480p x265 HEVC FLAC, AC3 2.0x2)(Dual Audio)[sxales].mkv",
+      "verified_prefix_bytes": 65695531,
+      "verified_prefix_sha256": "62a2e642d5558ae56f555b9c62e8834c257b14fa2a4217a3fd429308b59370b5",
+      "verified_torrent_pieces": 6649,
+      "torrent_pieces": 6649
+    },
+    "frames": [
+      {
+        "id": "e07-1",
+        "exiled_seconds": 73.991,
+        "sxales_seconds": 74.324,
+        "center_luma_correlation": 0.9925,
+        "dark_edges_at_640x480": {
+          "exiled": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "sxales": {
+            "top": 2,
+            "bottom": 0,
+            "left": 1,
+            "right": 0
+          }
+        }
+      },
+      {
+        "id": "e07-2",
+        "exiled_seconds": 94.011,
+        "sxales_seconds": 92.884,
+        "center_luma_correlation": 0.992752,
+        "dark_edges_at_640x480": {
+          "exiled": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "sxales": {
+            "top": 2,
+            "bottom": 0,
+            "left": 1,
+            "right": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "episode": 25,
+    "left": {
+      "episode": 25,
+      "torrent_hash": "40b90a3cc86979914ad1e5272204fd3ab1760e42",
+      "name": "[Exiled-Destiny]_Tenchi_Muyo_GXP_Ep25_(F4C12ADC).mkv",
+      "verified_prefix_bytes": 66926209,
+      "verified_prefix_sha256": "2e90c662514245b8b805d0369f77fc78ad4f0cf1c77be77dce6f0307574be347",
+      "verified_torrent_pieces": 8991,
+      "torrent_pieces": 9740
+    },
+    "right": {
+      "episode": 25,
+      "torrent_hash": "7e5bbfbb60e991d9957b204cb8851f58871e5367",
+      "name": "Tenchi Muyo GXP - 25 (DVDRip 720x480p x265 HEVC FLAC, AC3 2.0x2)(Dual Audio)[sxales].mkv",
+      "verified_prefix_bytes": 65246594,
+      "verified_prefix_sha256": "c8843d1f3df45437faa4a2aee7160a6651a27eeeca12216fbdb6faa689e67267",
+      "verified_torrent_pieces": 6649,
+      "torrent_pieces": 6649
+    },
+    "frames": [
+      {
+        "id": "e25-1",
+        "exiled_seconds": 5.005,
+        "sxales_seconds": 5.464,
+        "center_luma_correlation": 0.995888,
+        "dark_edges_at_640x480": {
+          "exiled": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "sxales": {
+            "top": 3,
+            "bottom": 0,
+            "left": 2,
+            "right": 3
+          }
+        }
+      },
+      {
+        "id": "e25-2",
+        "exiled_seconds": 101.018,
+        "sxales_seconds": 104.521,
+        "center_luma_correlation": 0.981168,
+        "dark_edges_at_640x480": {
+          "exiled": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "sxales": {
+            "top": 3,
+            "bottom": 0,
+            "left": 1,
+            "right": 0
+          }
+        }
+      }
+    ]
+  }
+]

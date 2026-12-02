@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tenchi Muyo! GXP — Edition Comparison</title>
+<style>
+  :root{color-scheme:dark;--text:#eae7dd;--muted:#bcb8ab;--line:#434347;--gold:#ffc97f;--base:#17171a;--surface:#212124}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--base);color:var(--text);font:16px/1.55 Aptos,"Segoe UI",sans-serif}
+  main{max-width:1160px;margin:auto;padding:clamp(20px,5vw,64px)}
+  h1{font:normal clamp(2.2rem,5vw,4rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:8px 0 16px}
+  h2{font:normal 1.65rem/1.2 Georgia,serif;margin:0 0 12px}
+  p{margin:0 0 12px}
+  .label,.timestamp,th{font-size:.78rem;letter-spacing:.06em}
+  .label{color:var(--gold);font-weight:700}
+  .intro{max-width:66ch;font-size:1.13rem;color:var(--muted);margin-bottom:29px}
+  .card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:clamp(14px,3vw,30px)}
+  .controls{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+  .controls label{display:grid;gap:4px}
+  select,button{background:var(--base);color:var(--text);border:1px solid var(--line);border-radius:6px;font:inherit;padding:7px 12px}
+  button[aria-pressed="true"]{color:var(--gold);border-color:var(--gold)}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .modes{display:flex;gap:6px}
+  .panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  figure{margin:0;min-width:0}
+  img{display:block;width:100%;height:auto;background:#111}
+  figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 0;font-size:.85rem}
+  .timestamp,.readout,.muted{color:var(--muted)}
+  .overlay{position:relative;max-width:640px;margin:auto;overflow:hidden}
+  .overlay .front{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+  .overlay .divider{position:absolute;inset:0 auto 0 var(--split);width:2px;background:var(--gold);pointer-events:none}
+  .slider{display:grid;gap:4px;max-width:640px;margin:8px auto}
+  input[type=range]{width:100%;accent-color:var(--gold)}
+  .finding{margin-top:16px;padding-left:12px;border-left:2px solid var(--gold)}
+  .facts{margin-top:20px;display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px 6px}
+  footer{padding:24px 0 0;color:var(--muted);font-size:.9rem}
+  a{color:var(--gold)}
+  [hidden]{display:none!important}
+  @media(max-width:720px){.facts{grid-template-columns:1fr} .timestamp{font-size:.66rem}.panel{gap:6px}}
+</style>
+</head>
+<body><main>
+<header>
+  <p class="label">ANIME FIDELITY RESEARCH</p>
+  <h1>Tenchi Muyo! GXP</h1>
+  <p class="intro">Four matched shots, two DVD encodes. Both display at 4:3. The sxales samples show a thin dark edge, slightly different framing, and more distinct detail in some backgrounds.</p>
+</header>
+<section class="card" aria-label="Frame comparison">
+  <div class="controls">
+    <label for="scene">Scene
+      <select id="scene">
+        <option value="e07-2">Episode 07 · Courtyard</option>
+        <option value="e07-1">Episode 07 · Fan close-up</option>
+        <option value="e25-1">Episode 25 · Star field</option>
+        <option value="e25-2">Episode 25 · Terrace</option>
+      </select>
+    </label>
+    <div class="modes" aria-label="Comparison view">
+      <button type="button" id="side" aria-pressed="true">Side by side</button>
+      <button type="button" id="wipe" aria-pressed="false">Wipe</button>
+    </div>
+  </div>
+  <div class="panel" id="panel">
+    <figure><img id="left" width="640" height="480" src="local-evidence/e07-2-exiled.webp" alt="Exiled-Destiny frame of the courtyard">
+      <figcaption><b>Exiled-Destiny</b><span class="timestamp" id="left-time">01:34.011</span></figcaption>
+    </figure>
+    <figure><img id="right" width="640" height="480" src="local-evidence/e07-2-sxales.webp" alt="sxales frame of the courtyard">
+      <figcaption><b>sxales</b><span class="timestamp" id="right-time">01:32.884</span></figcaption>
+    </figure>
+  </div>
+  <div id="wipe-pane" hidden>
+    <div class="overlay" id="overlay" style="--split:50%">
+      <img width="640" height="480" id="base" alt="">
+      <img width="640" height="480" id="front" class="front" alt="">
+      <span class="divider" aria-hidden="true"></span>
+    </div>
+    <div class="slider">
+      <label for="split">Exiled-Destiny on the left · sxales on the right</label>
+      <input id="split" type="range" min="0" max="100" value="50" aria-label="Percent of Exiled-Destiny visible">
+    </div>
+  </div>
+  <p id="finding" class="finding" aria-live="polite">Look at the leaves around the pillar and the thin dark border at the top of the sxales frame. The upper architectural edges also sit slightly differently.</p>
+</section>
+<div class="facts">
+  <section class="card">
+    <h2>What the frames show</h2>
+    <p>sxales retains a thin near-black band across the top and left in all four samples. At a common height of 480 pixels, it measures 2–3 pixels at the top and 1–2 pixels at the left. These edge measurements show where the picture sits within the frame. They cannot establish which DVD master retains more of the original image.</p>
+    <p>In the courtyard, sxales gives the foliage more definition. In the star field, more small points are visible. Source differences and filtering can both affect those details. Four stills cannot settle how the releases look in motion.</p>
+  </section>
+  <section class="card">
+    <h2>Display geometry</h2>
+    <table aria-label="Probed video geometry">
+      <thead><tr><th>Edition</th><th>Stored</th><th>Pixel ratio</th><th>Display</th></tr></thead>
+      <tbody><tr><td>Exiled-Destiny</td><td>640×480</td><td>1:1</td><td>4:3</td></tr>
+      <tr><td>sxales</td><td>720×480</td><td>8:9</td><td>4:3</td></tr></tbody>
+    </table>
+    <p class="muted" style="margin-top:10px">sxales displays at the same width because 720 × 8/9 = 640.</p>
+  </section>
+</div>
+<footer>
+  <p>The Exiled-Destiny download was incomplete. Every frame shown was decoded from a contiguous prefix rechecked against the torrent’s piece hashes. Small expression or pose differences can remain between matched samples.</p>
+  <a href="README.md">Read the method and limitations</a>
+</footer>
+</main>
+<script>
+"use strict";
+const scenes = {
+  "e07-2": ["courtyard", "01:34.011", "01:32.884", "Look at the leaves around the pillar and the thin dark border at the top of the sxales frame. The upper architectural edges also sit slightly differently."],
+  "e07-1": ["fan close-up", "01:13.991", "01:14.324", "The face and fan line up closely. The sxales copy has a visible dark edge at the top and left against the bright background."],
+  "e25-1": ["star field", "00:05.005", "00:05.464", "Look at the faint stars around Seina and the contour of his collar. The sxales copy shows more small points in the field."],
+  "e25-2": ["terrace", "01:41.018", "01:44.521", "Compare the pillar and railing to see the framing shift. This is a near-match. The character poses differ slightly."]
+};
+const el = id => document.getElementById(id);
+function setScene() {
+  const id = el("scene").value;
+  const [name, left, right, finding] = scenes[id];
+  el("left").src = el("front").src = "local-evidence/" + id + "-exiled.webp";
+  el("right").src = el("base").src = "local-evidence/" + id + "-sxales.webp";
+  el("left").alt = el("front").alt = "Exiled-Destiny frame of the " + name;
+  el("right").alt = el("base").alt = "sxales frame of the " + name;
+  el("left-time").textContent = left;
+  el("right-time").textContent = right;
+  el("finding").textContent = finding;
+}
+function setView(wipe) {
+  el("side").setAttribute("aria-pressed", String(!wipe));
+  el("wipe").setAttribute("aria-pressed", String(wipe));
+  el("panel").hidden = wipe;
+  el("wipe-pane").hidden = !wipe;
+}
+el("scene").addEventListener("change", setScene);
+el("side").addEventListener("click", () => setView(false));
+el("wipe").addEventListener("click", () => setView(true));
+el("split").addEventListener("input", e => el("overlay").style.setProperty("--split", e.currentTarget.value + "%"));
+setScene();
+</script>
+</body>
+</html>
